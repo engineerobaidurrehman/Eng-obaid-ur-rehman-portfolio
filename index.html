@@ -2391,44 +2391,21 @@ modal.addEventListener("click", event => {
 function createFileButton(filename, type) {
     const label = type === "pdf" ? "View PDF" : "Download Excel";
     const className = "file-button file-" + type;
-
-    if (!filename) {
-        return createElement("span", className + " file-disabled", "Coming Soon");
-    }
-
     const link = createElement("a", className, label);
-    link.href = filename;
+
+    // Files are stored beside index.html in the repository.
+    link.setAttribute("href", "./" + filename);
 
     if (type === "pdf") {
         link.target = "_blank";
         link.rel = "noopener noreferrer";
     } else {
         link.download = decodeURIComponent(filename);
-        link.addEventListener("click", async event => {
-            event.preventDefault();
-            const upperCaseFile = filename.replace(/\.xlsx$/i, ".XLSX");
-            const candidates = [filename, upperCaseFile];
-            for (const candidate of candidates) {
-                try {
-                    const response = await fetch(candidate, { method: "HEAD" });
-                    if (!response.ok || (response.headers.get("content-type") || "").includes("text/html")) continue;
-                    const download = document.createElement("a");
-                    download.href = candidate;
-                    download.download = decodeURIComponent(candidate);
-                    document.body.appendChild(download);
-                    download.click();
-                    download.remove();
-                    return;
-                } catch (error) {
-                    // Try the next filename.
-                }
-            }
-            alert("Excel sample unavailable. Please check the filename in the repository.");
-        });
     }
 
     return link;
 }
+
 /* ========================================
    GENERATE PORTFOLIO PROJECT CARDS
 ======================================== */
@@ -2761,3 +2738,4 @@ document.getElementById("currentYear")
 </body>
 
 </html>
+
