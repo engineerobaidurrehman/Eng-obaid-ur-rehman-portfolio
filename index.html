@@ -1131,6 +1131,33 @@ footer {
 
 </style>
 
+<style>
+/* White page background with the original dark cards */
+.project-card, .service-block, .video-card, .contact-box, .expertise-card { color: #ffffff; }
+.about-software span { color: #46535e; }
+body, .hero, #about, #videos, footer, .light-section {
+    background: #ffffff;
+    color: #10171e;
+}
+header { background: #19232c; color: #ffffff; border-color: #34414c; }
+header nav a { color: #d6dde1; }
+header nav a:hover, header .logo span { color: #d29342; }
+header .menu-toggle { color: #ffffff; border-color: #56636d; }
+nav a, .hero-subtitle, .hero-description, .market-line,
+.about-bio p, .about-market, .footer-content { color: #46535e; }
+.section-description, .portfolio-heading p { color: #53616c; }
+.section-label, .eyebrow, .about-bio .about-role { color: #936018; }
+.hero h1 span, .logo span, .footer-name { color: #936018; }
+.hero::before {
+    background-image: linear-gradient(rgba(16,23,30,.045) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(16,23,30,.045) 1px, transparent 1px);
+}
+.btn-outline { color: #19232c; }
+.menu-toggle { color: #19232c; border-color: #aeb8bf; }
+@media (max-width: 760px) {
+    nav { background: #19232c; }
+}
+</style>
 </head>
 
 <body>
@@ -1898,8 +1925,7 @@ const residentialProjects = [
             "Material Quantities",
             "Drawing Review"
         ],
-        pdf: "Lumber-takeoff-sample.pdf",
-        excel: "Lumber-takeoff-sample.xlsx"
+
     },
 
     {
@@ -1912,8 +1938,7 @@ const residentialProjects = [
             "Quantity Takeoff",
             "Bid Support"
         ],
-        pdf: "residential-gc-estimate.pdf",
-        excel: "residential-gc-estimate.xlsx"
+
     },
 
     {
@@ -1926,8 +1951,7 @@ const residentialProjects = [
             "Ceilings",
             "Materials"
         ],
-        pdf: "residential-drywall.pdf",
-        excel: "residential-drywall.xlsx"
+
     },
 
     {
@@ -1940,8 +1964,7 @@ const residentialProjects = [
             "Slab",
             "Rebar"
         ],
-        pdf: "residential-concrete.pdf",
-        excel: "residential-concrete.xlsx"
+
     },
 
     {
@@ -1954,8 +1977,7 @@ const residentialProjects = [
             "Tile",
             "Base"
         ],
-        pdf: "residential-flooring.pdf",
-        excel: "residential-flooring.xlsx"
+
     },
 
     {
@@ -1968,8 +1990,7 @@ const residentialProjects = [
             "Frames",
             "Hardware"
         ],
-        pdf: "residential-windows-doors.pdf",
-        excel: "residential-windows-doors.xlsx"
+
     },
 
     {
@@ -1982,8 +2003,7 @@ const residentialProjects = [
             "Thermal Insulation",
             "Material Quantities"
         ],
-        pdf: "Insulation_Residential.pdf",
-        excel: "Insulation_Residential.xlsx"
+
     }
 
 ];
@@ -2007,8 +2027,7 @@ const commercialProjects = [
             "Scope Review",
             "Bid Preparation"
         ],
-        pdf: "GC_Commercial.pdf",
-        excel: "commercial-gc-estimate.xlsx"
+
     },
 
     {
@@ -2020,8 +2039,7 @@ const commercialProjects = [
             "Quantity Takeoff",
             "Drawing Review"
         ],
-        pdf: "commercial-material-takeoff.pdf",
-        excel: "commercial-material-takeoff.xlsx"
+
     },
 
     {
@@ -2034,8 +2052,7 @@ const commercialProjects = [
             "Ceilings",
             "Insulation"
         ],
-        pdf: "commercial-drywall.pdf",
-        excel: "commercial-drywall.xlsx"
+
     },
 
     {
@@ -2048,8 +2065,7 @@ const commercialProjects = [
             "Sheathing",
             "Structural Members"
         ],
-        pdf: "commercial-lumber-takeoff.pdf",
-        excel: "commercial-lumber-takeoff.xlsx"
+
     },
 
     {
@@ -2062,8 +2078,7 @@ const commercialProjects = [
             "Paving",
             "Site Utilities"
         ],
-        pdf: "commercial-sitework.pdf",
-        excel: "commercial-sitework.xlsx"
+
     },
 
     {
@@ -2076,8 +2091,7 @@ const commercialProjects = [
             "Beams",
             "Columns"
         ],
-        pdf: "commercial-metal-fabrication.pdf",
-        excel: "commercial-metal-fabrication.xlsx"
+
     },
 
     {
@@ -2090,8 +2104,7 @@ const commercialProjects = [
             "Slabs",
             "Reinforcement"
         ],
-        pdf: "Concrete_Comercial.pdf",
-        excel: "Concrete_Comercial.xlsx"
+
     },
 
     {
@@ -2104,8 +2117,21 @@ const commercialProjects = [
             "Ceilings",
             "Material Quantities"
         ],
-        pdf: "Paint_Commercial.pdf",
-        excel: "Paint_Commercial.xlsx"
+
+    }
+
+    ,
+    {
+        title: "Commercial Façade Takeoff",
+        description: "Exterior façade quantities for commercial buildings, including cladding, curtain wall and exterior panels.",
+        scope: ["Façade", "Cladding", "Curtain Wall", "Exterior Panels"],
+
+    },
+    {
+        title: "Commercial Masonry Takeoff",
+        description: "Commercial masonry quantities for CMU, brick veneer and associated wall components.",
+        scope: ["Masonry", "CMU", "Brick Veneer", "Wall Areas"],
+
     }
 
 ];
@@ -2554,9 +2580,9 @@ function renderProjects(projects, containerId) {
 
         buttons.append(
 
-            createFileButton(project.pdf, "pdf"),
+            createFileButton(encodeURIComponent(project.title) + ".pdf", "pdf"),
 
-            createFileButton(project.excel, "excel")
+            createFileButton(encodeURIComponent(project.title) + ".xlsx", "excel")
 
         );
 
