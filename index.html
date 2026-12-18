@@ -2389,126 +2389,25 @@ modal.addEventListener("click", event => {
 ======================================== */
 
 function createFileButton(filename, type) {
-
-    const label =
-        type === "pdf" ? "View PDF" : "View Excel";
-
-    const className =
-        "file-button file-" + type;
+    const label = type === "pdf" ? "View PDF" : "Download Excel";
+    const className = "file-button file-" + type;
 
     if (!filename) {
-
-        return createElement(
-            "span",
-            className + " file-disabled",
-            "Coming Soon"
-        );
-
+        return createElement("span", className + " file-disabled", "Coming Soon");
     }
 
-    const link = createElement(
-        "a",
-        className,
-        label
-    );
-
+    const link = createElement("a", className, label);
     link.href = filename;
 
     if (type === "pdf") {
-
         link.target = "_blank";
         link.rel = "noopener noreferrer";
-
     } else {
-
-        link.download = "";
-
+        link.download = decodeURIComponent(filename);
     }
 
-    /*
-       Check if the requested file exists.
-       This prevents unavailable samples
-       from opening a broken page.
-    */
-
-    link.addEventListener("click", async event => {
-
-        if (location.protocol === "file:") {
-            return;
-        }
-
-        event.preventDefault();
-
-        let previewWindow = null;
-
-        if (type === "pdf") {
-            previewWindow = window.open("about:blank", "_blank");
-
-            if (previewWindow) {
-                previewWindow.opener = null;
-            }
-        }
-
-        try {
-
-            const response = await fetch(
-                link.href,
-                { method: "HEAD" }
-            );
-
-            const contentType =
-                response.headers.get("content-type") || "";
-
-            if (
-                !response.ok ||
-                contentType.includes("text/html")
-            ) {
-                throw new Error("File unavailable");
-            }
-
-            if (type === "pdf") {
-
-                if (previewWindow) {
-                    previewWindow.location.href = link.href;
-                } else {
-                    window.location.href = link.href;
-                }
-
-            } else {
-
-                const downloadLink =
-                    document.createElement("a");
-
-                downloadLink.href = link.href;
-                downloadLink.download = "";
-
-                document.body.appendChild(downloadLink);
-
-                downloadLink.click();
-                downloadLink.remove();
-
-            }
-
-        } catch (error) {
-
-            if (previewWindow) {
-                previewWindow.close();
-            }
-
-            alert(
-                "This sample is not available yet. " +
-                "Please check back later."
-            );
-
-        }
-
-    });
-
     return link;
-
 }
-
-
 /* ========================================
    GENERATE PORTFOLIO PROJECT CARDS
 ======================================== */
