@@ -2404,6 +2404,27 @@ function createFileButton(filename, type) {
         link.rel = "noopener noreferrer";
     } else {
         link.download = decodeURIComponent(filename);
+        link.addEventListener("click", async event => {
+            event.preventDefault();
+            const upperCaseFile = filename.replace(/\.xlsx$/i, ".XLSX");
+            const candidates = [filename, upperCaseFile];
+            for (const candidate of candidates) {
+                try {
+                    const response = await fetch(candidate, { method: "HEAD" });
+                    if (!response.ok || (response.headers.get("content-type") || "").includes("text/html")) continue;
+                    const download = document.createElement("a");
+                    download.href = candidate;
+                    download.download = decodeURIComponent(candidate);
+                    document.body.appendChild(download);
+                    download.click();
+                    download.remove();
+                    return;
+                } catch (error) {
+                    // Try the next filename.
+                }
+            }
+            alert("Excel sample unavailable. Please check the filename in the repository.");
+        });
     }
 
     return link;
