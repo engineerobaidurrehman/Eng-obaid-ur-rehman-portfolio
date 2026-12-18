@@ -1,2741 +1,369 @@
-
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Obaid ur Rehman | GC Estimator & Construction Takeoff Specialist</title>
-
-<meta name="description" content="Professional construction estimating, quantity takeoffs, material takeoffs and bid preparation services for residential and commercial contractors.">
+<title>Obaid ur Rehman | Construction Estimator Portfolio</title>
 
 <style>
-
-/* ========================================
-   GLOBAL SETTINGS
-======================================== */
-
-:root {
-    --dark: #10171e;
-    --panel: #19232c;
-    --border: #34414c;
-    --gold: #c48632;
-    --gold-light: #d29342;
-    --light: #f4f6f8;
-    --white: #ffffff;
-    --muted: #aeb8bf;
-    --text: #53616c;
-}
-
 * {
+    box-sizing: border-box;
     margin: 0;
     padding: 0;
-    box-sizing: border-box;
-}
-
-html {
-    scroll-behavior: smooth;
-    scroll-padding-top: 85px;
 }
 
 body {
-    font-family: Arial, Helvetica, sans-serif;
-    background: var(--dark);
-    color: var(--white);
-    line-height: 1.7;
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+    color: #19232c;
+    line-height: 1.6;
 }
-
-a {
-    text-decoration: none;
-    color: inherit;
-}
-
-button {
-    font-family: inherit;
-    cursor: pointer;
-}
-
-img {
-    max-width: 100%;
-}
-
-.container {
-    width: min(1180px, 92%);
-    margin: auto;
-}
-
-section {
-    padding: 90px 0;
-}
-
-.section-label {
-    color: var(--gold-light);
-    font-size: 11px;
-    font-weight: 800;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-    margin-bottom: 14px;
-}
-
-.section-title {
-    font-size: clamp(28px, 4vw, 40px);
-    line-height: 1.2;
-    letter-spacing: -1px;
-    margin-bottom: 16px;
-}
-
-.section-description {
-    color: var(--muted);
-    max-width: 760px;
-    font-size: 15px;
-}
-
-.light-section {
-    background: var(--light);
-    color: var(--dark);
-}
-
-.light-section .section-description {
-    color: var(--text);
-}
-
-.light-section .section-label {
-    color: #a76f23;
-}
-
-button:focus-visible,
-a:focus-visible {
-    outline: 2px solid var(--gold-light);
-    outline-offset: 4px;
-}
-
-
-/* ========================================
-   HEADER & NAVIGATION
-======================================== */
 
 header {
+    background: #19232c;
+    color: white;
+    padding: 20px 5%;
     position: sticky;
     top: 0;
-    z-index: 1000;
-    background: rgba(16, 23, 30, 0.97);
-    border-bottom: 1px solid #29343e;
-    backdrop-filter: blur(12px);
+    z-index: 100;
 }
 
-.nav {
-    min-height: 76px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 25px;
+header h1 {
+    color: #d29342;
+    font-size: 25px;
 }
 
-.logo {
-    font-size: 21px;
-    font-weight: 800;
-    letter-spacing: -0.5px;
-}
-
-.logo span {
-    color: var(--gold-light);
+header p {
+    color: #c2cbd1;
+    font-size: 14px;
 }
 
 nav {
+    margin-top: 12px;
     display: flex;
-    align-items: center;
-    gap: 25px;
+    gap: 20px;
+    flex-wrap: wrap;
 }
 
 nav a {
-    color: #c5ccd1;
-    font-size: 13px;
-    font-weight: 600;
-    transition: 0.2s;
+    color: white;
+    text-decoration: none;
 }
 
 nav a:hover {
-    color: var(--gold-light);
+    color: #d29342;
 }
 
-.menu-toggle {
-    display: none;
-    background: transparent;
-    border: 1px solid var(--border);
-    border-radius: 5px;
-    color: white;
-    padding: 7px 13px;
-    font-size: 23px;
-}
-
-
-/* ========================================
-   HERO SECTION
-======================================== */
-
-.hero {
-    min-height: 650px;
-    display: flex;
-    align-items: center;
-    position: relative;
-    overflow: hidden;
-    background: var(--dark);
-}
-
-.hero::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background-image:
-        linear-gradient(
-            rgba(255,255,255,0.025) 1px,
-            transparent 1px
-        ),
-        linear-gradient(
-            90deg,
-            rgba(255,255,255,0.025) 1px,
-            transparent 1px
-        );
-    background-size: 50px 50px;
-    pointer-events: none;
-}
-
-.hero-layout {
-    display: grid;
-    grid-template-columns: 1fr;
-    align-items: center;
-    position: relative;
-    z-index: 2;
-}
-
-.hero-content {
-    max-width: 850px;
-}
-
-.eyebrow {
-    color: var(--gold-light);
-    font-size: 12px;
-    font-weight: 800;
-    letter-spacing: 2.5px;
-    margin-bottom: 20px;
-}
-
-.hero h1 {
-    font-size: clamp(40px, 6vw, 70px);
-    line-height: 1.08;
-    letter-spacing: -2px;
-    margin-bottom: 25px;
-}
-
-.hero h1 span {
-    color: var(--gold-light);
-}
-
-.hero-subtitle {
-    font-size: 21px;
-    color: #c2cbd1;
-    max-width: 760px;
-    margin-bottom: 20px;
-}
-
-.hero-description {
-    color: #929da5;
-    font-size: 15px;
-    max-width: 700px;
-    margin-bottom: 32px;
-}
-
-.hero-buttons {
-    display: flex;
-    gap: 14px;
-    flex-wrap: wrap;
-}
-
-.btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    min-height: 48px;
-    padding: 0 25px;
-    border-radius: 4px;
-    font-size: 13px;
-    font-weight: 700;
-    transition: 0.2s;
-}
-
-.btn-primary {
-    background: var(--gold);
-    border: 1px solid var(--gold);
-    color: var(--dark);
-}
-
-.btn-primary:hover {
-    background: var(--gold-light);
-}
-
-.btn-outline {
-    border: 1px solid #586570;
-    color: white;
-}
-
-.btn-outline:hover {
-    border-color: var(--gold);
-    color: var(--gold-light);
-}
-
-.market-line {
-    margin-top: 35px;
-    color: #929da5;
-    font-size: 12px;
-    border-left: 2px solid var(--gold);
-    padding-left: 13px;
-}
-
-
-/* ========================================
-   NEW PREMIUM ABOUT SECTION
-======================================== */
-
-#about {
-    background: #141e27;
-    border-top: 1px solid var(--border);
-    border-bottom: 1px solid var(--border);
-}
-
-.about-new {
-    max-width: 1050px;
-}
-
-.about-profile-grid {
-    display: grid;
-    grid-template-columns: 270px minmax(0, 1fr);
-    gap: 55px;
-    align-items: center;
-    margin-top: 30px;
-}
-
-.about-portrait {
-    position: relative;
-    aspect-ratio: 4 / 5;
-    background: var(--panel);
-    border: 1px solid var(--gold);
-    border-radius: 6px;
-    overflow: hidden;
-}
-
-.about-portrait img {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-}
-
-.about-portrait img[hidden] {
-    display: none;
-}
-
-.about-photo-placeholder {
-    height: 100%;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 14px;
-    color: #82909c;
-    font-size: 12px;
-}
-
-.about-photo-placeholder svg {
-    width: 70px;
-    height: 70px;
-}
-
-.about-experience {
-    background: var(--gold);
-    color: var(--dark);
-    margin-top: 10px;
-    padding: 13px;
-    text-align: center;
-    border-radius: 4px;
-}
-
-.about-experience strong {
-    display: block;
-    font-size: 28px;
-    line-height: 1.2;
-}
-
-.about-experience span {
-    font-size: 12px;
-    font-weight: 600;
-}
-
-.about-bio h2 {
-    font-size: clamp(32px, 4vw, 48px);
-    line-height: 1.15;
-    letter-spacing: -1px;
-}
-
-.about-bio .about-role {
-    color: var(--gold-light);
-    font-size: 17px;
-    font-weight: 700;
-    padding: 12px 0 20px;
-    border-bottom: 1px solid var(--border);
-    margin-bottom: 22px;
-}
-
-.about-bio p {
-    color: #b5c0c9;
-    font-size: 16px;
-    line-height: 1.85;
-}
-
-.about-market {
-    margin-top: 24px;
-    color: #b5c0c9;
-    border-left: 2px solid var(--gold);
-    padding-left: 13px;
-    font-size: 13px;
-}
-
-.about-expertise {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 14px;
-    margin-top: 35px;
-    padding-top: 28px;
-    border-top: 1px solid var(--border);
-}
-
-.expertise-card {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-    background: var(--panel);
-    border: 1px solid var(--border);
-    border-radius: 5px;
-    padding: 24px 12px;
-    transition: 0.25s;
-}
-
-.expertise-card:hover {
-    transform: translateY(-4px);
-    border-color: var(--gold);
-}
-
-.expertise-card svg {
-    width: 30px;
-    height: 30px;
-    color: var(--gold-light);
-}
-
-.expertise-card span {
-    font-size: 13px;
-    font-weight: 600;
-}
-
-.software-label {
-    margin-top: 30px;
-}
-
-.about-software {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 12px;
-}
-
-.about-software span {
-    padding: 13px;
-    text-align: center;
-    color: #d6dde1;
-    border: 1px solid var(--border);
-    border-radius: 4px;
-    font-size: 13px;
-}
-
-
-/* ========================================
-   SERVICES — BUILDING BLOCK THEME
-======================================== */
-
-.service-blocks {
-    margin-top: 45px;
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 16px;
-}
-
-.service-block {
-    position: relative;
-    min-height: 215px;
-    background: var(--panel);
-    border: 1px solid var(--border);
-    border-radius: 7px;
-    padding: 24px;
-    color: white;
-    text-align: left;
-    overflow: hidden;
-    transition: 0.25s;
-}
-
-.service-block::before {
-    content: "";
-    position: absolute;
-    left: 0;
-    top: 0;
-    width: 5px;
-    height: 100%;
-    background: var(--gold);
-}
-
-.service-block:hover {
-    transform: translateY(-6px);
-    border-color: var(--gold);
-    box-shadow: 0 18px 35px rgba(0,0,0,0.18);
-}
-
-.service-number {
-    color: var(--gold-light);
-    font-size: 10px;
-    font-weight: 800;
-    letter-spacing: 1.5px;
-    margin-bottom: 30px;
-}
-
-.service-icon {
-    position: absolute;
-    top: 18px;
-    right: 18px;
-    width: 40px;
-    height: 40px;
-    border: 1px solid #46535e;
-    border-radius: 5px;
-    display: grid;
-    place-items: center;
-    color: var(--gold-light);
-    font-size: 22px;
-}
-
-.service-block h3 {
-    font-size: 18px;
-    margin-bottom: 9px;
-}
-
-.service-block p {
-    font-size: 12px;
-    color: var(--muted);
-    padding-bottom: 25px;
-}
-
-.service-action {
-    position: absolute;
-    bottom: 16px;
-    right: 18px;
-    color: var(--gold-light);
-    font-size: 10px;
-    font-weight: 700;
-    letter-spacing: 1px;
-}
-
-
-/* ========================================
-   SERVICE POP-UP
-======================================== */
-
-.service-modal {
-    width: min(720px, 92%);
-    max-height: 85vh;
-    overflow-y: auto;
+main {
+    width: min(1180px, 92%);
     margin: auto;
-    padding: 38px;
-    background: var(--panel);
-    color: white;
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    box-shadow: 0 30px 80px rgba(0,0,0,0.4);
+    padding: 40px 0;
 }
 
-.service-modal::backdrop {
-    background: rgba(0,0,0,0.75);
-}
-
-.modal-close {
-    position: absolute;
-    top: 14px;
-    right: 17px;
-    width: 35px;
-    height: 35px;
-    background: transparent;
-    color: white;
-    border: 1px solid var(--border);
-    border-radius: 4px;
-    font-size: 23px;
-}
-
-.modal-close:hover {
-    background: var(--gold);
-}
-
-.service-modal h2 {
-    font-size: 30px;
-    margin-bottom: 14px;
-}
-
-.modal-description {
-    color: var(--muted);
-    font-size: 14px;
-    margin-bottom: 25px;
-}
-
-.modal-scope-list {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 10px;
-}
-
-.modal-scope-item {
-    background: #232e37;
-    border: 1px solid var(--border);
-    border-radius: 4px;
-    padding: 12px;
-    font-size: 13px;
-}
-
-.modal-scope-item::before {
-    content: "✓ ";
-    color: var(--gold-light);
-}
-
-.modal-footer {
-    border-top: 1px solid var(--border);
-    margin-top: 25px;
-    padding-top: 20px;
-    color: var(--muted);
-    font-size: 12px;
-}
-
-
-/* ========================================
-   PROJECT PORTFOLIO
-======================================== */
-
-.portfolio-category {
-    margin-top: 55px;
-}
-
-.portfolio-heading {
-    display: flex;
-    align-items: center;
-    gap: 15px;
-    margin-bottom: 25px;
-}
-
-.portfolio-heading-icon {
-    width: 45px;
-    height: 45px;
-    background: var(--gold);
-    color: var(--dark);
-    border-radius: 5px;
-    display: grid;
-    place-items: center;
-    font-size: 22px;
-}
-
-.portfolio-heading h3 {
-    font-size: 24px;
-}
-
-.portfolio-heading p {
-    color: var(--muted);
-    font-size: 12px;
-}
-
-.portfolio-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 16px;
-}
-
-.project-card {
-    background: var(--panel);
-    border: 1px solid var(--border);
-    border-radius: 7px;
-    overflow: hidden;
-    transition: 0.25s;
-}
-
-.project-card:hover {
-    transform: translateY(-3px);
-    border-color: var(--gold);
-}
-
-.project-top {
-    padding: 25px;
-}
-
-.project-label,
-.scope-label,
-.project-files-label {
-    color: var(--gold-light);
-    font-size: 10px;
-    font-weight: 800;
-    letter-spacing: 1.2px;
+h2 {
     margin-bottom: 12px;
 }
 
-.project-card h4 {
-    font-size: 18px;
+.intro {
+    color: #53616c;
+    margin-bottom: 25px;
+}
+
+section {
+    margin-bottom: 45px;
+    scroll-margin-top: 140px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.card {
+    background: #19232c;
+    color: white;
+    border: 1px solid #34414c;
+    border-radius: 7px;
+    overflow: hidden;
+}
+
+.card-top {
+    padding: 22px;
+}
+
+.label {
+    color: #d29342;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1.3px;
+    margin-bottom: 10px;
+}
+
+.card h3 {
+    font-size: 19px;
     margin-bottom: 8px;
 }
 
-.project-card p {
-    font-size: 13px;
-    color: var(--muted);
+.card p {
+    color: #b7c2ca;
+    font-size: 14px;
 }
 
-.project-scope,
-.project-files {
-    border-top: 1px solid var(--border);
-    padding: 18px 25px;
+.scope, .files {
+    border-top: 1px solid #34414c;
+    padding: 16px 22px;
 }
 
-.scope-tags {
+.tags {
     display: flex;
-    flex-wrap: wrap;
     gap: 7px;
+    flex-wrap: wrap;
 }
 
-.scope-tag {
-    background: #242f38;
-    color: #c2cbd0;
+.tag {
+    background: #26333d;
+    color: #d6dde1;
     padding: 5px 9px;
+    font-size: 12px;
     border-radius: 3px;
-    font-size: 11px;
 }
 
-.project-file-buttons {
+.buttons {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 9px;
 }
 
-.file-button {
-    min-height: 42px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    border: 1px solid #56636d;
-    border-radius: 4px;
-    color: #d6dde1;
-    font-size: 12px;
-    font-weight: 600;
-    transition: 0.2s;
-}
-
-.file-pdf {
-    border-color: #945858;
-}
-
-.file-excel {
-    border-color: #49765d;
-}
-
-.file-button:hover {
-    border-color: var(--gold);
-    color: var(--gold-light);
-}
-
-.file-disabled {
-    opacity: 0.45;
-    cursor: default;
-}
-
-
-/* ========================================
-   TAKEOFF VIDEOS
-======================================== */
-
-#videos {
-    background: #141e27;
-    border-top: 1px solid var(--border);
-}
-
-.video-grid {
-    margin-top: 35px;
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 18px;
-}
-
-.video-card {
-    background: var(--panel);
-    border: 1px solid var(--border);
-    border-radius: 6px;
-    overflow: hidden;
-}
-
-.video-card video,
-.video-card iframe {
-    width: 100%;
-    aspect-ratio: 16 / 9;
+.button {
     display: block;
-    border: 0;
-    background: #080d11;
-}
-
-.video-placeholder {
-    aspect-ratio: 16 / 9;
-    background:
-        linear-gradient(135deg, #19232c, #293640);
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    color: var(--gold-light);
-    gap: 10px;
-}
-
-.play-icon {
-    width: 50px;
-    height: 50px;
-    border: 1px solid var(--gold);
-    border-radius: 50%;
-    display: grid;
-    place-items: center;
-    font-size: 20px;
-}
-
-.video-placeholder span {
-    font-size: 11px;
-    letter-spacing: 1px;
-}
-
-.video-content {
-    padding: 23px;
-}
-
-.video-category {
-    color: var(--gold-light);
-    font-size: 10px;
-    font-weight: 800;
-    letter-spacing: 1px;
-    margin-bottom: 10px;
-}
-
-.video-content h3 {
-    font-size: 18px;
-    margin-bottom: 9px;
-}
-
-.video-content p {
-    font-size: 13px;
-    color: var(--muted);
-}
-
-
-/* ========================================
-   BLOGS & ARTICLES
-======================================== */
-
-.blog-grid {
-    margin-top: 40px;
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 18px;
-}
-
-.blog-card {
-    background: white;
-    border: 1px solid #dce2e6;
-    border-radius: 6px;
-    overflow: hidden;
-    transition: 0.25s;
-}
-
-.blog-card:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 15px 30px rgba(20,30,40,0.08);
-}
-
-.blog-image {
-    height: 150px;
-    background:
-        linear-gradient(135deg, #1a252e, #293640);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: var(--gold-light);
-    font-size: 12px;
-    font-weight: 800;
-    letter-spacing: 1.5px;
+    padding: 10px;
+    border-radius: 4px;
     text-align: center;
-    padding: 15px;
-}
-
-.blog-content {
-    padding: 24px;
-}
-
-.blog-category {
-    color: #a76f23;
-    font-size: 10px;
-    font-weight: 800;
-    letter-spacing: 1px;
-    margin-bottom: 10px;
-}
-
-.blog-content h3 {
-    font-size: 18px;
-    margin-bottom: 12px;
-}
-
-.blog-content p {
-    color: var(--text);
+    text-decoration: none;
+    color: white;
     font-size: 13px;
-    margin-bottom: 15px;
+    font-weight: bold;
 }
 
-.blog-content details {
-    font-size: 13px;
-    color: var(--text);
+.pdf {
+    border: 1px solid #b66a6a;
 }
 
-.blog-content summary {
-    color: #a76f23;
-    font-size: 11px;
-    font-weight: 800;
-    cursor: pointer;
-    letter-spacing: 0.5px;
+.excel {
+    border: 1px solid #57906d;
 }
 
-.blog-content details p {
-    margin-top: 15px;
+.button:hover {
+    background: #34414c;
 }
-
-
-/* ========================================
-   CONTACT SECTION
-======================================== */
-
-.contact-grid {
-    margin-top: 40px;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 18px;
-}
-
-.contact-box {
-    background: var(--panel);
-    border: 1px solid var(--border);
-    border-radius: 6px;
-    padding: 30px;
-}
-
-.contact-box h3 {
-    font-size: 21px;
-    margin-bottom: 12px;
-}
-
-.contact-box p {
-    color: var(--muted);
-    font-size: 14px;
-    margin-bottom: 20px;
-}
-
-.contact-link {
-    color: var(--gold-light);
-    font-size: 14px;
-    font-weight: 700;
-    overflow-wrap: anywhere;
-}
-
-
-/* ========================================
-   FOOTER
-======================================== */
 
 footer {
-    border-top: 1px solid var(--border);
-    background: #0c1218;
-    padding: 25px 0;
+    background: #19232c;
+    color: #c2cbd1;
+    padding: 20px;
+    text-align: center;
 }
 
-.footer-content {
-    display: flex;
-    justify-content: space-between;
-    gap: 20px;
-    color: #89959e;
-    font-size: 12px;
-}
-
-.footer-name {
-    color: var(--gold-light);
-}
-
-
-/* ========================================
-   MOBILE RESPONSIVENESS
-======================================== */
-
-@media (max-width: 1000px) {
-
-    .service-blocks {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    nav {
-        gap: 15px;
-    }
-
-    .video-grid,
-    .blog-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-}
-
-@media (max-width: 760px) {
-
-    section {
-        padding: 55px 0;
-    }
-
-    .menu-toggle {
-        display: block;
-    }
-
-    nav {
-        display: none;
-        position: absolute;
-        top: 76px;
-        left: 0;
-        right: 0;
-        background: var(--dark);
-        padding: 25px;
-        flex-direction: column;
-        align-items: flex-start;
-        border-bottom: 1px solid var(--border);
-    }
-
-    nav.active {
-        display: flex;
-    }
-
-    .hero {
-        min-height: 580px;
-    }
-
-    .hero h1 {
-        font-size: clamp(36px, 9vw, 55px);
-        letter-spacing: -1px;
-    }
-
-    .hero-subtitle {
-        font-size: 18px;
-    }
-
-    .about-profile-grid {
-        grid-template-columns: 1fr;
-        gap: 30px;
-    }
-
-    .about-portrait-column {
-        width: min(240px, 100%);
-        margin: auto;
-    }
-
-    .about-bio h2 {
-        font-size: 35px;
-    }
-
-    .about-bio p {
-        font-size: 15px;
-    }
-
-    .about-expertise {
+@media (max-width: 700px) {
+    .grid {
         grid-template-columns: 1fr;
     }
-
-    .expertise-card {
-        flex-direction: row;
-        justify-content: flex-start;
-        padding: 17px 20px;
-    }
-
-    .about-software {
-        gap: 6px;
-    }
-
-    .about-software span {
-        font-size: 11px;
-        padding: 10px 5px;
-    }
-
-    .portfolio-grid,
-    .contact-grid,
-    .video-grid,
-    .blog-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .service-modal {
-        padding: 30px 20px;
-    }
-
-    .modal-scope-list {
-        grid-template-columns: 1fr;
-    }
-
-    .footer-content {
-        flex-direction: column;
-        text-align: center;
-    }
-
-}
-
-@media (max-width: 450px) {
-
-    .service-blocks {
-        grid-template-columns: 1fr;
-    }
-
-    .service-block {
-        min-height: 190px;
-    }
-
-    .logo {
-        font-size: 18px;
-    }
-
-}
-
-@media (prefers-reduced-motion: reduce) {
-
-    html {
-        scroll-behavior: auto;
-    }
-
-    *,
-    *::before,
-    *::after {
-        transition: none !important;
-    }
-
-}
-
-</style>
-
-<style>
-/* White page background with the original dark cards */
-.project-card, .service-block, .video-card, .contact-box, .expertise-card { color: #ffffff; }
-.about-software span { color: #46535e; }
-body, .hero, #about, #videos, footer, .light-section {
-    background: #ffffff;
-    color: #10171e;
-}
-header { background: #19232c; color: #ffffff; border-color: #34414c; }
-header nav a { color: #d6dde1; }
-header nav a:hover, header .logo span { color: #d29342; }
-header .menu-toggle { color: #ffffff; border-color: #56636d; }
-nav a, .hero-subtitle, .hero-description, .market-line,
-.about-bio p, .about-market, .footer-content { color: #46535e; }
-.section-description, .portfolio-heading p { color: #53616c; }
-.section-label, .eyebrow, .about-bio .about-role { color: #936018; }
-.hero h1 span, .logo span, .footer-name { color: #936018; }
-.hero::before {
-    background-image: linear-gradient(rgba(16,23,30,.045) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(16,23,30,.045) 1px, transparent 1px);
-}
-.btn-outline { color: #19232c; }
-.menu-toggle { color: #19232c; border-color: #aeb8bf; }
-@media (max-width: 760px) {
-    nav { background: #19232c; }
 }
 </style>
 </head>
 
 <body>
 
-
-<!-- =====================================
-     HEADER
-====================================== -->
-
 <header>
+    <h1>Obaid ur Rehman</h1>
+    <p>GC Estimator & Construction Takeoff Specialist</p>
 
-    <div class="container nav">
-
-        <a href="#home" class="logo">
-            Obaid <span>ur Rehman</span>
-        </a>
-
-        <button class="menu-toggle"
-                id="menuToggle"
-                aria-label="Open navigation"
-                aria-expanded="false"
-                aria-controls="navigation">
-            ☰
-        </button>
-
-        <nav id="navigation">
-
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#services">Services</a>
-            <a href="#portfolio">Portfolio</a>
-            <a href="#videos">Takeoff Videos</a>
-            <a href="#vlogs">Blogs</a>
-            <a href="#contact">Contact</a>
-
-        </nav>
-
-    </div>
-
+    <nav>
+        <a href="#residential">Residential</a>
+        <a href="#commercial">Commercial</a>
+    </nav>
 </header>
 
-
-<!-- =====================================
-     HOME / HERO
-====================================== -->
-
-<section class="hero" id="home">
-
-    <div class="container hero-layout">
-
-        <div class="hero-content">
-
-            <div class="eyebrow">
-                U.S. CONSTRUCTION ESTIMATING
-            </div>
-
-            <h1>
-                GC Estimator &amp;
-                <span>Construction Takeoff Specialist</span>
-            </h1>
-
-            <p class="hero-subtitle">
-                Construction quantity takeoffs,
-                material takeoffs and estimating support
-                for contractors and builders.
-            </p>
-
-            <p class="hero-description">
-                I specialize in U.S. construction estimating
-                with hands-on experience in lumber, drywall,
-                concrete, material and quantity takeoffs,
-                while also supporting Australian and UK
-                construction projects.
-            </p>
-
-            <div class="hero-buttons">
-
-                <a href="#portfolio" class="btn btn-primary">
-                    View My Work
-                </a>
-
-                <a href="#contact" class="btn btn-outline">
-                    Contact Me
-                </a>
-
-            </div>
-
-            <div class="market-line">
-                Primary market: United States
-                · Supporting Australian &amp; UK projects
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-<!-- =====================================
-     REDESIGNED ABOUT SECTION
-====================================== -->
-
-<section id="about">
-
-    <div class="container about-new">
-
-        <div class="section-label">
-            01 / The Professional Behind the Estimate
-        </div>
-
-        <div class="about-profile-grid">
-
-            <div class="about-portrait-column">
-
-                <div class="about-portrait">
-
-                    <div class="about-photo-placeholder">
-
-                        <svg viewBox="0 0 24 24"
-                             fill="none"
-                             stroke="currentColor"
-                             stroke-width="1.2"
-                             aria-hidden="true">
-
-                            <circle cx="12" cy="8" r="4"/>
-
-                            <path d="M4 22v-3a8 8 0 0 1 16 0v3"/>
-
-                        </svg>
-
-                        <span>Professional Portrait</span>
-
-                    </div>
-
-                    <img src="profile.jpg"
-                         alt="Obaid ur Rehman"
-                         hidden
-                         onload="this.hidden=false"
-                         onerror="this.hidden=true">
-
-                </div>
-
-                <div class="about-experience">
-
-                    <strong>5+ Years</strong>
-
-                    <span>Professional Experience</span>
-
-                </div>
-
-            </div>
-
-            <div class="about-bio">
-
-                <h2>Obaid ur Rehman</h2>
-
-                <p class="about-role">
-                    Civil Engineer | Construction Estimator
-                </p>
-
-                <p>
-                    With over five years of professional experience,
-                    I specialize in residential and commercial
-                    construction estimating, comprehensive GC
-                    takeoffs, scope analysis and quality assurance.
-                    I help contractors transform complex architectural
-                    and structural drawings into accurate, organized
-                    and bid-ready deliverables that support bidding,
-                    procurement and project planning.
-                </p>
-
-                <div class="about-market">
-                    United States · Australia · United Kingdom
-                </div>
-
-            </div>
-
-        </div>
-
-        <div class="about-expertise">
-
-            <div class="expertise-card">
-
-                <svg viewBox="0 0 24 24"
-                     fill="none"
-                     stroke="currentColor"
-                     stroke-width="1.6"
-                     stroke-linecap="round"
-                     stroke-linejoin="round"
-                     aria-hidden="true">
-
-                    <path d="m3 16 13-13 5 5L8 21z
-                             M7 12l3 3
-                             m1-7 3 3
-                             m1-7 3 3"/>
-
-                </svg>
-
-                <span>Quantity Takeoff</span>
-
-            </div>
-
-            <div class="expertise-card">
-
-                <svg viewBox="0 0 24 24"
-                     fill="none"
-                     stroke="currentColor"
-                     stroke-width="1.6"
-                     stroke-linecap="round"
-                     aria-hidden="true">
-
-                    <rect x="5" y="2"
-                          width="14" height="20" rx="2"/>
-
-                    <path d="M8 6h8
-                             M8 11h1
-                             m6 0h1
-                             m-8 4h1
-                             m6 0h1
-                             m-8 4h1
-                             m6 0h1"/>
-
-                </svg>
-
-                <span>GC Estimating</span>
-
-            </div>
-
-            <div class="expertise-card">
-
-                <svg viewBox="0 0 24 24"
-                     fill="none"
-                     stroke="currentColor"
-                     stroke-width="1.6"
-                     stroke-linecap="round"
-                     stroke-linejoin="round"
-                     aria-hidden="true">
-
-                    <path d="M12 22s8-4 8-11V5
-                             l-8-3-8 3v6
-                             c0 7 8 11 8 11z
-                             M9 12l2 2 4-4"/>
-
-                </svg>
-
-                <span>Quality Assurance</span>
-
-            </div>
-
-        </div>
-
-        <div class="section-label software-label">
-            Industry-Standard Software
-        </div>
-
-        <div class="about-software">
-
-            <span>PlanSwift</span>
-            <span>Bluebeam Revu</span>
-            <span>Microsoft Excel</span>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-<!-- =====================================
-     SERVICES
-====================================== -->
-
-<section id="services" class="light-section">
-
-    <div class="container">
-
-        <div class="section-label">
-            Services
-        </div>
-
-        <h2 class="section-title">
-            Construction Estimating Services
-        </h2>
-
-        <p class="section-description">
-            Comprehensive construction estimating and
-            quantity takeoff services designed to support
-            general contractors, subcontractors and builders.
-            Select a service to explore its detailed scope.
-        </p>
-
-        <div class="service-blocks" id="serviceGrid">
-        </div>
-
-    </div>
-
-</section>
-
-
-<!-- =====================================
-     PORTFOLIO
-====================================== -->
-
-<section id="portfolio">
-
-    <div class="container">
-
-        <div class="section-label">
-            Project Portfolio
-        </div>
-
-        <h2 class="section-title">
-            Residential &amp; Commercial Projects
-        </h2>
-
-        <p class="section-description">
-            Explore construction estimating samples,
-            drawing markups, material takeoffs and
-            contractor-ready quantity spreadsheets.
-        </p>
-
-        <!-- RESIDENTIAL PROJECTS -->
-
-        <div class="portfolio-category">
-
-            <div class="portfolio-heading">
-
-                <div class="portfolio-heading-icon">
-                    ⌂
-                </div>
-
-                <div>
-
-                    <h3>Residential Projects</h3>
-
-                    <p>
-                        Single-family, multifamily and
-                        residential construction estimating.
-                    </p>
-
-                </div>
-
-            </div>
-
-            <div class="portfolio-grid"
-                 id="residentialProjects">
-            </div>
-
-        </div>
-
-        <!-- COMMERCIAL PROJECTS -->
-
-        <div class="portfolio-category">
-
-            <div class="portfolio-heading">
-
-                <div class="portfolio-heading-icon">
-                    ▦
-                </div>
-
-                <div>
-
-                    <h3>Commercial Projects</h3>
-
-                    <p>
-                        Commercial buildings and
-                        multi-trade construction estimating.
-                    </p>
-
-                </div>
-
-            </div>
-
-            <div class="portfolio-grid"
-                 id="commercialProjects">
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-<!-- =====================================
-     TAKEOFF VIDEO LIBRARY
-====================================== -->
-
-<section id="videos">
-
-    <div class="container">
-
-        <div class="section-label">
-            Practical Demonstrations
-        </div>
-
-        <h2 class="section-title">
-            Takeoff Video Library
-        </h2>
-
-        <p class="section-description">
-            Explore practical construction estimating
-            workflows, drawing interpretation, digital
-            quantity takeoffs and material calculations
-            using professional estimating software.
-        </p>
-
-        <div class="video-grid" id="videoLibrary">
-        </div>
-
-    </div>
-
-</section>
-
-
-<!-- =====================================
-     BLOGS & ARTICLES
-====================================== -->
-
-<section id="vlogs" class="light-section">
-
-    <div class="container">
-
-        <div class="section-label">
-            Blogs &amp; Articles
-        </div>
-
-        <h2 class="section-title">
-            Estimating Insights
-        </h2>
-
-        <p class="section-description">
-            Practical articles about construction estimating,
-            quantity takeoffs, construction materials,
-            drawing interpretation and bidding workflows.
-        </p>
-
-        <div class="blog-grid" id="blogLibrary">
-        </div>
-
-    </div>
-
-</section>
-
-
-<!-- =====================================
-     CONTACT
-====================================== -->
-
-<section id="contact">
-
-    <div class="container">
-
-        <div class="section-label">
-            Contact
-        </div>
-
-        <h2 class="section-title">
-            Let's Discuss Your Next Project.
-        </h2>
-
-        <p class="section-description">
-            Looking for reliable construction estimating,
-            material takeoffs or quantity takeoff support?
-            Get in touch to discuss your project requirements.
-        </p>
-
-        <div class="contact-grid">
-
-            <div class="contact-box">
-
-                <h3>Email</h3>
-
-                <p>
-                    For estimating inquiries, project
-                    discussions and sample requests.
-                </p>
-
-                <!-- REPLACE WITH YOUR ACTUAL EMAIL -->
-
-                <a href="mailto:YOUR_EMAIL@example.com"
-                   class="contact-link">
-
-                    YOUR_EMAIL@example.com
-
-                </a>
-
-            </div>
-
-            <div class="contact-box">
-
-                <h3>LinkedIn</h3>
-
-                <p>
-                    Connect with me professionally and
-                    explore my construction estimating
-                    background.
-                </p>
-
-                <a href="https://www.linkedin.com/in/engineer-obaid-ur-rehman/"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   class="contact-link">
-
-                    View LinkedIn Profile →
-
-                </a>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-<!-- =====================================
-     FOOTER
-====================================== -->
-
-<footer>
-
-    <div class="container footer-content">
-
-        <p>
-
-            © <span id="currentYear">2026</span>
-
-            <span class="footer-name">
-                Obaid ur Rehman
-            </span>
-
-            — GC Estimator &amp; Construction Takeoff Specialist
-
-        </p>
-
-        <p>U.S. Construction Estimating</p>
-
-    </div>
-
-</footer>
-
-
-<!-- =====================================
-     SERVICE DETAIL MODAL
-====================================== -->
-
-<dialog class="service-modal"
-        id="serviceModal"
-        aria-labelledby="modalTitle">
-
-    <button class="modal-close"
-            id="modalClose"
-            aria-label="Close service details">
-        ×
-    </button>
-
-    <div class="section-label" id="modalNumber">
-        Service
-    </div>
-
-    <h2 id="modalTitle"></h2>
-
-    <p class="modal-description"
-       id="modalDescription">
+<main>
+    <h2>Project Portfolio</h2>
+    <p class="intro">
+        Explore residential and commercial construction takeoff samples.
     </p>
 
-    <div class="section-label">
-        Detailed Scope
-    </div>
+    <section id="residential">
+        <h2>Residential Projects</h2>
+        <div class="grid" id="residentialGrid"></div>
+    </section>
 
-    <div class="modal-scope-list"
-         id="modalScope">
-    </div>
+    <section id="commercial">
+        <h2>Commercial Projects</h2>
+        <div class="grid" id="commercialGrid"></div>
+    </section>
+</main>
 
-    <div class="modal-footer">
-        Quantity takeoffs and estimating deliverables
-        are prepared from architectural, structural
-        and construction drawings according to
-        project requirements.
-    </div>
-
-</dialog>
-
-
-<!-- =====================================
-     JAVASCRIPT
-====================================== -->
+<footer>Obaid ur Rehman | Construction Estimating</footer>
 
 <script>
-
-/* ========================================
-   SERVICE DATA
-======================================== */
-
-const services = [
-
-    {
-        title: "GC Estimate",
-        icon: "▦",
-        description:
-            "Comprehensive multi-trade construction estimating and bid preparation support.",
-        scope: [
-            "Complete project quantity takeoff",
-            "Trade-by-trade scope breakdown",
-            "Material quantity calculations",
-            "Labor quantity organization",
-            "Subcontractor scope review",
-            "Drawing and specification review",
-            "Bid preparation",
-            "Estimate organization",
-            "Alternates and options",
-            "Addenda review"
-        ]
-    },
-
-    {
-        title: "Paint",
-        icon: "▤",
-        description:
-            "Detailed interior and exterior painting quantity takeoffs.",
-        scope: [
-            "Interior wall painting",
-            "Exterior wall painting",
-            "Ceiling painting",
-            "Doors and frames",
-            "Trim and base painting",
-            "Primer quantities",
-            "Finish coat quantities",
-            "Surface preparation",
-            "Paint material calculations"
-        ]
-    },
-
-    {
-        title: "Drywall",
-        icon: "▥",
-        description:
-            "Wall, ceiling, gypsum board and metal framing quantity takeoffs.",
-        scope: [
-            "Gypsum wallboard",
-            "Type X gypsum board",
-            "Moisture-resistant board",
-            "Metal studs and tracks",
-            "Ceiling drywall",
-            "Shaft wall assemblies",
-            "Insulation",
-            "Joint treatment",
-            "Fire-rated assemblies"
-        ]
-    },
-
-    {
-        title: "Lumber Takeoff",
-        icon: "⌂",
-        description:
-            "Detailed structural wood framing and lumber material takeoffs.",
-        scope: [
-            "Wall framing",
-            "Floor framing",
-            "Roof framing",
-            "Studs and plates",
-            "Headers and beams",
-            "LVL and engineered lumber",
-            "Floor joists",
-            "Roof trusses",
-            "Wall and roof sheathing",
-            "Blocking and hardware"
-        ]
-    },
-
-    {
-        title: "Metal Fabrication",
-        icon: "⚙",
-        description:
-            "Structural steel and miscellaneous metal quantity takeoffs.",
-        scope: [
-            "Structural steel beams",
-            "Steel columns",
-            "Steel channels",
-            "Angles",
-            "HSS members",
-            "Metal stairs",
-            "Handrails and guardrails",
-            "Base plates",
-            "Miscellaneous metals"
-        ]
-    },
-
-    {
-        title: "Flooring",
-        icon: "▧",
-        description:
-            "Room-by-room flooring and floor finish material takeoffs.",
-        scope: [
-            "Ceramic and porcelain tiles",
-            "Luxury vinyl tile",
-            "Vinyl composition tile",
-            "Carpet and carpet tile",
-            "Wood flooring",
-            "Rubber flooring",
-            "Base and transitions",
-            "Floor preparation",
-            "Underlayment"
-        ]
-    },
-
-    {
-        title: "Windows & Doors",
-        icon: "⊞",
-        description:
-            "Opening schedules, window and door material quantities.",
-        scope: [
-            "Window schedules",
-            "Door schedules",
-            "Interior doors",
-            "Exterior doors",
-            "Door frames",
-            "Window types and dimensions",
-            "Glazing",
-            "Door hardware",
-            "Opening quantities"
-        ]
-    },
-
-    {
-        title: "Sitework",
-        icon: "△",
-        description:
-            "Site development and civil construction quantity takeoffs.",
-        scope: [
-            "Site demolition",
-            "Earthwork quantities",
-            "Excavation and backfill",
-            "Asphalt paving",
-            "Concrete paving",
-            "Curbs and sidewalks",
-            "Site drainage",
-            "Landscaping quantities",
-            "Site utilities"
-        ]
-    }
-
-];
-
-
-/* ========================================
-   RESIDENTIAL PROJECT DATA
-
-   Add additional residential projects here.
-   PDF and Excel filenames must match GitHub.
-======================================== */
-
 const residentialProjects = [
-
     {
         title: "Residential Lumber Takeoff",
-        description:
-            "Sample lumber and framing takeoff prepared from residential construction drawings.",
-        scope: [
-            "Lumber Takeoff",
-            "Framing",
-            "Material Quantities",
-            "Drawing Review"
-        ],
-
+        scope: ["Lumber", "Framing", "Sheathing"]
     },
-
     {
         title: "Residential GC Estimate",
-        description:
-            "General contractor estimating sample covering multiple residential construction scopes.",
-        scope: [
-            "GC Estimate",
-            "Material Takeoff",
-            "Quantity Takeoff",
-            "Bid Support"
-        ],
-
+        scope: ["GC Estimate", "Material Takeoff"]
     },
-
     {
         title: "Residential Drywall Takeoff",
-        description:
-            "Wall and ceiling drywall quantities prepared from architectural drawings.",
-        scope: [
-            "Drywall",
-            "Wall Area",
-            "Ceilings",
-            "Materials"
-        ],
-
+        scope: ["Drywall", "Wall Area", "Ceilings"]
     },
-
     {
         title: "Residential Concrete Takeoff",
-        description:
-            "Concrete quantities covering foundations, slabs and related scopes.",
-        scope: [
-            "Concrete",
-            "Foundation",
-            "Slab",
-            "Rebar"
-        ],
-
+        scope: ["Concrete", "Foundation", "Slabs"]
     },
-
     {
         title: "Residential Flooring Takeoff",
-        description:
-            "Room-by-room flooring quantities prepared for residential finishes.",
-        scope: [
-            "Flooring",
-            "LVT",
-            "Tile",
-            "Base"
-        ],
-
+        scope: ["Flooring", "Tile", "Base"]
     },
-
     {
         title: "Residential Windows & Doors",
-        description:
-            "Opening schedules and quantities for residential windows and doors.",
-        scope: [
-            "Windows",
-            "Doors",
-            "Frames",
-            "Hardware"
-        ],
-
+        scope: ["Windows", "Doors", "Frames"]
     },
-
     {
         title: "Residential Insulation Takeoff",
-        description:
-            "Detailed insulation quantity takeoff for residential construction.",
-        scope: [
-            "Wall Insulation",
-            "Ceiling Insulation",
-            "Thermal Insulation",
-            "Material Quantities"
-        ],
-
+        scope: ["Insulation", "Walls", "Ceilings"]
     }
-
 ];
 
-
-/* ========================================
-   COMMERCIAL PROJECT DATA
-
-   Add additional commercial projects here.
-======================================== */
-
 const commercialProjects = [
-
     {
         title: "Commercial GC Estimate",
-        description:
-            "Comprehensive general contractor estimating sample covering multiple commercial construction trades.",
-        scope: [
-            "GC Estimate",
-            "Multi-Trade Takeoff",
-            "Scope Review",
-            "Bid Preparation"
-        ],
-
+        scope: ["GC Estimate", "Multi-Trade Takeoff"]
     },
-
     {
         title: "Commercial Material Takeoff",
-        description:
-            "Organized material quantities prepared from commercial construction drawings.",
-        scope: [
-            "Material Takeoff",
-            "Quantity Takeoff",
-            "Drawing Review"
-        ],
-
+        scope: ["Materials", "Quantities"]
     },
-
     {
         title: "Commercial Drywall Takeoff",
-        description:
-            "Detailed gypsum board, metal framing and ceiling quantities.",
-        scope: [
-            "Drywall",
-            "Metal Studs",
-            "Ceilings",
-            "Insulation"
-        ],
-
+        scope: ["Drywall", "Metal Studs", "Ceilings"]
     },
-
     {
         title: "Commercial Lumber Takeoff",
-        description:
-            "Structural wood framing quantities for commercial construction.",
-        scope: [
-            "Wood Framing",
-            "Lumber",
-            "Sheathing",
-            "Structural Members"
-        ],
-
+        scope: ["Wood Framing", "Lumber", "Sheathing"]
     },
-
     {
         title: "Commercial Sitework Takeoff",
-        description:
-            "Site development and civil construction quantity takeoff sample.",
-        scope: [
-            "Sitework",
-            "Earthwork",
-            "Paving",
-            "Site Utilities"
-        ],
-
+        scope: ["Sitework", "Earthwork", "Paving", "Utilities"]
     },
-
     {
         title: "Commercial Metal Fabrication",
-        description:
-            "Structural steel and miscellaneous metal quantity takeoff sample.",
-        scope: [
-            "Structural Steel",
-            "Metal Fabrication",
-            "Beams",
-            "Columns"
-        ],
-
+        scope: ["Structural Steel", "Metal Fabrication"]
     },
-
     {
         title: "Commercial Concrete Takeoff",
-        description:
-            "Detailed concrete quantity takeoff prepared for commercial construction.",
-        scope: [
-            "Concrete",
-            "Footings",
-            "Slabs",
-            "Reinforcement"
-        ],
-
+        scope: ["Concrete", "Footings", "Slabs"]
     },
-
     {
         title: "Commercial Painting Takeoff",
-        description:
-            "Interior and exterior painting quantities prepared for commercial building finishes.",
-        scope: [
-            "Painting",
-            "Wall Finishes",
-            "Ceilings",
-            "Material Quantities"
-        ],
-
-    }
-
-    ,
+        scope: ["Painting", "Walls", "Ceilings"]
+    },
     {
-        title: "Commercial Façade Takeoff",
-        description: "Exterior façade quantities for commercial buildings, including cladding, curtain wall and exterior panels.",
-        scope: ["Façade", "Cladding", "Curtain Wall", "Exterior Panels"],
-
+        title: "Commercial Facade Takeoff",
+        scope: ["Facade", "Cladding", "Curtain Wall"]
     },
     {
         title: "Commercial Masonry Takeoff",
-        description: "Commercial masonry quantities for CMU, brick veneer and associated wall components.",
-        scope: ["Masonry", "CMU", "Brick Veneer", "Wall Areas"],
-
+        scope: ["Masonry", "CMU", "Brick Veneer"]
     }
-
 ];
 
+function createFileButton(title, extension, label, className) {
+    const link = document.createElement("a");
+    const filename = title + "." + extension;
 
-/* ========================================
-   TAKEOFF VIDEO DATA
+    link.className = "button " + className;
+    link.textContent = label;
 
-   For MP4 videos:
-   src: "videos/lumber-takeoff.mp4"
+    link.href = "./" + encodeURIComponent(filename);
 
-   For YouTube videos:
-   youtube: "YOUR_VIDEO_ID"
-
-   Leave both empty until a video is ready.
-======================================== */
-
-const takeoffVideos = [
-
-    {
-        category: "Lumber Framing",
-        title: "Residential Lumber Takeoff",
-        description:
-            "Understanding wall framing, floor framing, roof framing and lumber quantity calculations.",
-        src: "",
-        youtube: ""
-    },
-
-    {
-        category: "Drywall",
-        title: "Drywall Quantity Takeoff",
-        description:
-            "Measuring gypsum board, metal framing, wall assemblies and ceiling quantities.",
-        src: "",
-        youtube: ""
-    },
-
-    {
-        category: "General Construction",
-        title: "Complete GC Takeoff Workflow",
-        description:
-            "Reviewing construction drawings and organizing quantities for a multi-trade construction estimate.",
-        src: "",
-        youtube: ""
-    }
-
-];
-
-
-/* ========================================
-   BLOG DATA
-
-   Add future articles to this section.
-======================================== */
-
-const blogs = [
-
-    {
-        category: "Construction Estimating",
-        title: "How to Read Construction Drawings",
-        description:
-            "A practical overview of reviewing architectural and structural drawings before starting a takeoff.",
-        content: [
-            "Start by reviewing the drawing index, general notes, project specifications and the latest issued addenda.",
-            "Compare architectural and structural drawings to identify discrepancies, missing information and scope gaps.",
-            "Verify drawing scales before measuring quantities. Use written dimensions to calibrate drawings wherever possible.",
-            "Document assumptions and prepare RFIs for information that cannot be confirmed from the bid documents."
-        ]
-    },
-
-    {
-        category: "Lumber Takeoff",
-        title: "Lumber Takeoff Basics",
-        description:
-            "Understanding wall framing, floor framing, roof framing and structural wood components.",
-        content: [
-            "A complete lumber takeoff begins with a review of structural notes, framing plans, sections and connection details.",
-            "Separate wall framing, floor framing and roof framing into individual takeoff categories.",
-            "Identify stud spacing, plate requirements, headers, blocking, engineered lumber and sheathing.",
-            "Review structural hardware and special framing conditions before finalizing material quantities."
-        ]
-    },
-
-    {
-        category: "Bid Preparation",
-        title: "From Takeoff to Contractor Estimate",
-        description:
-            "How measured quantities are organized into useful estimating information for contractor bidding.",
-        content: [
-            "Quantity takeoff is the foundation of a construction estimate, but quantities alone do not establish the installed cost.",
-            "Organize quantities by trade, material description, specification and unit of measurement.",
-            "Apply appropriate material prices, labor productivity, equipment requirements and waste allowances.",
-            "Review exclusions, assumptions, overhead, profit and project-specific risks before submitting the estimate."
-        ]
-    }
-
-];
-
-
-/* ========================================
-   HELPER FUNCTIONS
-======================================== */
-
-function createElement(tag, className, text) {
-
-    const element = document.createElement(tag);
-
-    if (className) {
-        element.className = className;
-    }
-
-    if (text !== undefined) {
-        element.textContent = text;
-    }
-
-    return element;
-
-}
-
-
-/* ========================================
-   GENERATE SERVICE CARDS
-======================================== */
-
-const serviceGrid =
-    document.getElementById("serviceGrid");
-
-services.forEach((service, index) => {
-
-    const card = createElement(
-        "button",
-        "service-block"
-    );
-
-    card.type = "button";
-
-    const number = createElement(
-        "div",
-        "service-number",
-        "SERVICE " + String(index + 1).padStart(2, "0")
-    );
-
-    const icon = createElement(
-        "div",
-        "service-icon",
-        service.icon
-    );
-
-    icon.setAttribute("aria-hidden", "true");
-
-    const title = createElement(
-        "h3",
-        "",
-        service.title
-    );
-
-    const description = createElement(
-        "p",
-        "",
-        service.description
-    );
-
-    const action = createElement(
-        "span",
-        "service-action",
-        "View Scope →"
-    );
-
-    card.append(
-        number,
-        icon,
-        title,
-        description,
-        action
-    );
-
-    card.addEventListener("click", () => {
-        openService(index);
-    });
-
-    serviceGrid.appendChild(card);
-
-});
-
-
-/* ========================================
-   SERVICE MODAL FUNCTIONS
-======================================== */
-
-const modal =
-    document.getElementById("serviceModal");
-
-function openService(index) {
-
-    const service = services[index];
-
-    document.getElementById("modalNumber")
-        .textContent =
-        "SERVICE " + String(index + 1).padStart(2, "0");
-
-    document.getElementById("modalTitle")
-        .textContent = service.title;
-
-    document.getElementById("modalDescription")
-        .textContent = service.description;
-
-    const scope =
-        document.getElementById("modalScope");
-
-    scope.replaceChildren();
-
-    service.scope.forEach(item => {
-
-        scope.appendChild(
-            createElement(
-                "div",
-                "modal-scope-item",
-                item
-            )
-        );
-
-    });
-
-    modal.showModal();
-
-}
-
-document.getElementById("modalClose")
-    .addEventListener("click", () => {
-
-        modal.close();
-
-    });
-
-modal.addEventListener("click", event => {
-
-    if (event.target !== modal) return;
-
-    const bounds = modal.getBoundingClientRect();
-
-    if (
-        event.clientX < bounds.left ||
-        event.clientX > bounds.right ||
-        event.clientY < bounds.top ||
-        event.clientY > bounds.bottom
-    ) {
-        modal.close();
-    }
-
-});
-
-
-/* ========================================
-   PDF & EXCEL FILE BUTTONS
-======================================== */
-
-function createFileButton(filename, type) {
-    const label = type === "pdf" ? "View PDF" : "Download Excel";
-    const className = "file-button file-" + type;
-    const link = createElement("a", className, label);
-
-    // Files are stored beside index.html in the repository.
-    link.setAttribute("href", "./" + filename);
-
-    if (type === "pdf") {
+    if (extension === "pdf") {
         link.target = "_blank";
         link.rel = "noopener noreferrer";
     } else {
-        link.download = decodeURIComponent(filename);
+        link.download = filename;
     }
 
     return link;
 }
 
-/* ========================================
-   GENERATE PORTFOLIO PROJECT CARDS
-======================================== */
-
 function renderProjects(projects, containerId) {
-
-    const container =
-        document.getElementById(containerId);
+    const container = document.getElementById(containerId);
 
     projects.forEach((project, index) => {
+        const card = document.createElement("article");
+        card.className = "card";
 
-        const card =
-            createElement("article", "project-card");
+        const top = document.createElement("div");
+        top.className = "card-top";
 
-        const top =
-            createElement("div", "project-top");
+        const number = document.createElement("div");
+        number.className = "label";
+        number.textContent =
+            "PROJECT " + String(index + 1).padStart(2, "0");
 
-        const number = createElement(
-            "div",
-            "project-label",
-            "PROJECT " +
-            String(index + 1).padStart(2, "0")
-        );
+        const title = document.createElement("h3");
+        title.textContent = project.title;
 
-        const title =
-            createElement("h4", "", project.title);
+        top.append(number, title);
+        card.appendChild(top);
 
-        const description =
-            createElement("p", "", project.description);
+        const scope = document.createElement("div");
+        scope.className = "scope";
 
-        top.append(
-            number,
-            title,
-            description
-        );
+        const scopeLabel = document.createElement("div");
+        scopeLabel.className = "label";
+        scopeLabel.textContent = "SCOPE";
 
-        const scope =
-            createElement("div", "project-scope");
-
-        const scopeLabel =
-            createElement("div", "scope-label", "SCOPE");
-
-        const tags =
-            createElement("div", "scope-tags");
+        const tags = document.createElement("div");
+        tags.className = "tags";
 
         project.scope.forEach(item => {
-
-            tags.appendChild(
-                createElement("span", "scope-tag", item)
-            );
-
+            const tag = document.createElement("span");
+            tag.className = "tag";
+            tag.textContent = item;
+            tags.appendChild(tag);
         });
 
         scope.append(scopeLabel, tags);
+        card.appendChild(scope);
 
-        const files =
-            createElement("div", "project-files");
+        const files = document.createElement("div");
+        files.className = "files";
 
-        const filesLabel = createElement(
-            "div",
-            "project-files-label",
-            "PROJECT FILES"
-        );
+        const filesLabel = document.createElement("div");
+        filesLabel.className = "label";
+        filesLabel.textContent = "PROJECT FILES";
 
-        const buttons = createElement(
-            "div",
-            "project-file-buttons"
-        );
+        const buttons = document.createElement("div");
+        buttons.className = "buttons";
 
         buttons.append(
-
-            createFileButton(encodeURIComponent(project.title) + ".pdf", "pdf"),
-
-            createFileButton(encodeURIComponent(project.title) + ".xlsx", "excel")
-
+            createFileButton(project.title, "pdf", "View PDF", "pdf"),
+            createFileButton(project.title, "xlsx", "Download Excel", "excel")
         );
 
         files.append(filesLabel, buttons);
-
-        card.append(top, scope, files);
-
+        card.appendChild(files);
         container.appendChild(card);
-
     });
-
 }
 
-renderProjects(
-    residentialProjects,
-    "residentialProjects"
-);
-
-renderProjects(
-    commercialProjects,
-    "commercialProjects"
-);
-
-
-/* ========================================
-   GENERATE TAKEOFF VIDEOS
-======================================== */
-
-const videoLibrary =
-    document.getElementById("videoLibrary");
-
-takeoffVideos.forEach(item => {
-
-    const card =
-        createElement("article", "video-card");
-
-    if (
-        item.youtube &&
-        /^[a-zA-Z0-9_-]{11}$/.test(item.youtube)
-    ) {
-
-        const iframe =
-            document.createElement("iframe");
-
-        iframe.src =
-            "https://www.youtube-nocookie.com/embed/" +
-            item.youtube;
-
-        iframe.title = item.title;
-
-        iframe.loading = "lazy";
-
-        iframe.allowFullscreen = true;
-
-        iframe.allow =
-            "accelerometer; autoplay; encrypted-media; " +
-            "gyroscope; picture-in-picture; web-share";
-
-        card.appendChild(iframe);
-
-    } else if (item.src) {
-
-        const video =
-            document.createElement("video");
-
-        video.src = item.src;
-        video.controls = true;
-        video.preload = "metadata";
-        video.playsInline = true;
-
-        card.appendChild(video);
-
-    } else {
-
-        const placeholder = createElement(
-            "div",
-            "video-placeholder"
-        );
-
-        const play = createElement(
-            "div",
-            "play-icon",
-            "▶"
-        );
-
-        play.setAttribute("aria-hidden", "true");
-
-        const message = createElement(
-            "span",
-            "",
-            "VIDEO COMING SOON"
-        );
-
-        placeholder.append(play, message);
-
-        card.appendChild(placeholder);
-
-    }
-
-    const content =
-        createElement("div", "video-content");
-
-    const category = createElement(
-        "div",
-        "video-category",
-        item.category.toUpperCase()
-    );
-
-    const title =
-        createElement("h3", "", item.title);
-
-    const description =
-        createElement("p", "", item.description);
-
-    content.append(
-        category,
-        title,
-        description
-    );
-
-    card.appendChild(content);
-
-    videoLibrary.appendChild(card);
-
-});
-
-
-/* ========================================
-   GENERATE BLOG ARTICLES
-======================================== */
-
-const blogLibrary =
-    document.getElementById("blogLibrary");
-
-blogs.forEach(blog => {
-
-    const card =
-        createElement("article", "blog-card");
-
-    const image = createElement(
-        "div",
-        "blog-image",
-        blog.category.toUpperCase()
-    );
-
-    const content =
-        createElement("div", "blog-content");
-
-    const category = createElement(
-        "div",
-        "blog-category",
-        blog.category.toUpperCase()
-    );
-
-    const title =
-        createElement("h3", "", blog.title);
-
-    const description =
-        createElement("p", "", blog.description);
-
-    const details =
-        document.createElement("details");
-
-    const summary = createElement(
-        "summary",
-        "",
-        "READ ARTICLE"
-    );
-
-    details.appendChild(summary);
-
-    blog.content.forEach(paragraph => {
-
-        details.appendChild(
-            createElement("p", "", paragraph)
-        );
-
-    });
-
-    content.append(
-        category,
-        title,
-        description,
-        details
-    );
-
-    card.append(image, content);
-
-    blogLibrary.appendChild(card);
-
-});
-
-
-/* ========================================
-   MOBILE NAVIGATION
-======================================== */
-
-const menuToggle =
-    document.getElementById("menuToggle");
-
-const navigation =
-    document.getElementById("navigation");
-
-menuToggle.addEventListener("click", () => {
-
-    const isOpen =
-        navigation.classList.toggle("active");
-
-    menuToggle.textContent =
-        isOpen ? "×" : "☰";
-
-    menuToggle.setAttribute(
-        "aria-expanded",
-        String(isOpen)
-    );
-
-    menuToggle.setAttribute(
-        "aria-label",
-        isOpen ? "Close navigation" : "Open navigation"
-    );
-
-});
-
-navigation.querySelectorAll("a").forEach(link => {
-
-    link.addEventListener("click", () => {
-
-        navigation.classList.remove("active");
-
-        menuToggle.textContent = "☰";
-
-        menuToggle.setAttribute(
-            "aria-expanded",
-            "false"
-        );
-
-        menuToggle.setAttribute(
-            "aria-label",
-            "Open navigation"
-        );
-
-    });
-
-});
-
-
-/* ========================================
-   AUTOMATIC COPYRIGHT YEAR
-======================================== */
-
-document.getElementById("currentYear")
-    .textContent = new Date().getFullYear();
-
+renderProjects(residentialProjects, "residentialGrid");
+renderProjects(commercialProjects, "commercialGrid");
 </script>
 
 </body>
-
 </html>
-
